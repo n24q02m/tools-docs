@@ -1,0 +1,22 @@
+# Coverage is reported for scripts/sync-sources.mjs, the docs compilation script
+# tested by `pnpm test` with a 95% line, branch, and function coverage gate.
+coverage:
+  status:
+    project:
+      default:
+        target: 95%
+        threshold: 1%
+        informational: true
+    patch:
+      default:
+        target: 95%
+        informational: true
+
+comment:
+  layout: "reach, diff, flags, files"
+  require_changes: true
+
+ignore:
+  - "scripts/*.test.mjs"
+  - "src/**"
+  - "public/**"

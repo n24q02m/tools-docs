@@ -1,8 +1,7 @@
 name: CD
 on:
   workflow_dispatch:
-permissions:
-  contents: read
+permissions: {}
 # ci-policy: allow concurrency reason: serialize deploys, never cancel one mid-publish
 concurrency:
   group: deploy
@@ -11,7 +10,14 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: read
     steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+          disable-telemetry: true
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
@@ -31,10 +37,15 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 26
+          package-manager-cache: false
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
         with:
           version: 12
-      - run: pnpm install --frozen-lockfile
+      - name: Set up Socket Firewall
+        uses: SocketDev/action@ba6de6cc0565af1f42295590380973573297e31f # v1.3.2
+        with:
+          mode: firewall
+      - run: sfw pnpm install --frozen-lockfile
       - run: pnpm run build
         env:
           SKRET_DIR: ${{ github.workspace }}/sources/skret
