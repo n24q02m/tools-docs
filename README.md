@@ -4,6 +4,7 @@
 
 [![CI](https://github.com/n24q02m/tools-docs/actions/workflows/ci.yml/badge.svg)](https://github.com/n24q02m/tools-docs/actions/workflows/ci.yml)
 [![CD](https://github.com/n24q02m/tools-docs/actions/workflows/cd.yml/badge.svg)](https://github.com/n24q02m/tools-docs/actions/workflows/cd.yml)
+[![codecov](https://codecov.io/gh/n24q02m/tools-docs/graph/badge.svg)](https://codecov.io/gh/n24q02m/tools-docs)
 [![Docs](https://img.shields.io/badge/docs-docs.n24q02m.com-blue)](https://docs.n24q02m.com)
 
 [![Astro Starlight](https://img.shields.io/badge/Astro-Starlight-BC52EE?logo=astro&logoColor=white)](https://starlight.astro.build)
