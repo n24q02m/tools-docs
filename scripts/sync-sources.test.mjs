@@ -302,3 +302,20 @@ test('portal-only pages may sit under plugins/ too', () => {
   assert.throws(() => syncSources(f), /plugins\/servers\/wet\/setup\.md.*both/);
   rmSync(f.base, { recursive: true, force: true });
 });
+
+test('portal docs do not link to nonexistent /plugins/get-started/ index route', () => {
+  const portalRoot = join(dirname(fileURLToPath(import.meta.url)), '..', 'src', 'content', 'docs');
+  const walk = (dir) => {
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      const full = join(dir, entry.name);
+      if (entry.isDirectory()) {
+        if (entry.name === 'skret' || entry.name === 'plugins') continue;
+        walk(full);
+      } else if (/\.mdx?$/.test(entry.name)) {
+        const text = readFileSync(full, 'utf8');
+        assert.doesNotMatch(text, /(?:href=["']|link:\s*|]\()\/plugins\/get-started\/(?:["'\s)#]|$)/, full);
+      }
+    }
+  };
+  walk(portalRoot);
+});
