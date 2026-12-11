@@ -1,0 +1,30 @@
+# n24q02m tools
+
+> Documentation portal for the n24q02m OSS tool stack: local-first MCP servers, cloud-backed secret management, release automation, and shared core libraries.
+
+## Portal & Overview
+
+- [Portal Home](https://docs.n24q02m.com/): Entry point to documentation across all n24q02m tools and libraries.
+- [Getting Started](https://docs.n24q02m.com/get-started/overview/): Ecosystem overview, modes, and quick-start links.
+- [Package Managers](https://docs.n24q02m.com/install/package-managers/): Installing CLI tools and MCP servers via uv, bun, npm, Homebrew, and Scoop.
+- [Tool Matrix](https://docs.n24q02m.com/reference/tool-matrix/): Feature and transport comparison across the MCP server stack.
+
+## MCP Servers (claude-plugins)
+
+- [Plugins Overview](https://docs.n24q02m.com/plugins/): Marketplace installation, transport modes, and shared conventions.
+- [crg](https://docs.n24q02m.com/tools/crg/): Tree-sitter AST + SQLite call/impact/review code-graph MCP server (`n24q02m-crg`).
+- [mnemo](https://docs.n24q02m.com/tools/mnemo/): Local-first SQLite + semantic memory MCP server (`n24q02m-mnemo`).
+- [wet](https://docs.n24q02m.com/tools/wet/): Web extraction and crawl/search MCP server (`n24q02m-wet`).
+- [telegram](https://docs.n24q02m.com/tools/telegram/): Telegram Bot & user-session MCP server (`n24q02m-telegram`).
+- [notion](https://docs.n24q02m.com/tools/notion/): Notion workspace MCP server (`@n24q02m/notion`).
+- [email](https://docs.n24q02m.com/tools/email/): Multi-provider IMAP/SMTP email MCP server (`@n24q02m/email`).
+- [workspace](https://docs.n24q02m.com/tools/workspace/): Google Workspace (Drive, Gmail, Calendar, Docs, Sheets) MCP server (`@n24q02m/workspace`).
+- [bdrive](https://docs.n24q02m.com/bdrive/overview/): Google Drive transfer and sync toolkit (`bdrive`).
+
+## CLI & Libraries
+
+- [skret](https://docs.n24q02m.com/skret/): Multi-cloud secret manager CLI and MCP server (AWS SSM, GCP Secret Manager, OCI Vault, Azure Key Vault); dedicated [skret llms.txt](https://skret.n24q02m.com/llms.txt).
+- [better-semantic-release](https://docs.n24q02m.com/bsr/overview/): Multi-channel semantic release automation (`better-semantic-release`).
+- [fastretrieval](https://docs.n24q02m.com/fastretrieval/overview/): Local embedding and reranking service and client (`fastretrieval`).
+- [hull](https://docs.n24q02m.com/hull/overview/): Shared MCP core helpers for Python (`n24q02m-hull`) and TypeScript (`@n24q02m/hull`).
+- [sillstone](https://docs.n24q02m.com/sillstone/overview/): Lightweight foundation utilities (`sillstone`).

@@ -319,3 +319,16 @@ test('portal docs do not link to nonexistent /plugins/get-started/ index route',
   };
   walk(portalRoot);
 });
+
+test('portal serves /llms.txt directly instead of redirecting to skret', () => {
+  const siteRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
+  const llmsTxt = readFileSync(join(siteRoot, 'public', 'llms.txt'), 'utf8');
+  assert.match(llmsTxt, /^# n24q02m tools\r?\n/);
+
+  const redirects = readFileSync(join(siteRoot, 'public', '_redirects'), 'utf8');
+  const redirectLines = redirects
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter((line) => line && !line.startsWith('#'));
+  assert.ok(!redirectLines.some((line) => line.startsWith('/llms.txt ')), 'public/_redirects must not redirect /llms.txt');
+});
