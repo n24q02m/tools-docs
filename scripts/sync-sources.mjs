@@ -39,6 +39,9 @@ const CONTENT = join('docs', 'src', 'content', 'docs');
 const GENERATOR = join('docs', 'scripts', 'sync-plugin-docs.mjs');
 const SKRET_EDIT = 'https://github.com/n24q02m/skret/edit/main/docs/src/content/docs';
 const PLUGINS_EDIT = 'https://github.com/n24q02m/claude-plugins/edit/main/docs/src/content/docs';
+const SKRET_LLMS = join('docs', 'public', 'llms.txt');
+const SKRET_ORIGIN = 'https://skret.n24q02m.com/';
+const PORTAL_SKRET_ORIGIN = 'https://docs.n24q02m.com/skret/';
 // Older claude-plugins checkouts hold copies of this portal's sections there,
 // written by its former reverse syncs; never feed them back in.
 const PLUGINS_SKIP = new Set(['tools', 'skret']);
@@ -114,7 +117,7 @@ function compileSite(contentDir, { mount, editBase, skip, generated = new Set() 
  * Regenerate <docsDir>/skret and <docsDir>/plugins from the two source checkouts
  * plus the overlay. Every input is checked before anything under docsDir changes.
  */
-export function syncSources({ skretDir, pluginsDir, docsDir, overlayDir }) {
+export function syncSources({ skretDir, pluginsDir, docsDir, overlayDir, publicDir }) {
   const skretContent = join(skretDir, CONTENT);
   const pluginsContent = join(pluginsDir, CONTENT);
   const generator = join(pluginsDir, GENERATOR);
@@ -156,6 +159,16 @@ export function syncSources({ skretDir, pluginsDir, docsDir, overlayDir }) {
     mkdirSync(dirname(dest), { recursive: true });
     writeFileSync(dest, pages.get(rel));
   }
+  if (publicDir) {
+    const dest = join(publicDir, 'skret', 'llms.txt');
+    const src = join(skretDir, SKRET_LLMS);
+    if (existsSync(src)) {
+      mkdirSync(dirname(dest), { recursive: true });
+      writeFileSync(dest, toLf(readFileSync(src, 'utf8')).replaceAll(SKRET_ORIGIN, PORTAL_SKRET_ORIGIN));
+    } else {
+      rmSync(dest, { force: true });
+    }
+  }
   return counts;
 }
 
@@ -169,6 +182,7 @@ export function main(root, env) {
     pluginsDir: resolve(env.CLAUDE_PLUGINS_DIR || join(root, '..', 'claude-plugins')),
     docsDir: join(root, 'src', 'content', 'docs'),
     overlayDir: join(root, 'src', 'portal-pages'),
+    publicDir: join(root, 'public'),
   });
   console.log(
     `sync-sources: ${counts.skret} skret, ${counts.plugins} claude-plugins and ${counts.overlay} portal-only file(s)`,

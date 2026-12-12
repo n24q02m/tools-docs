@@ -13,7 +13,7 @@ Full documentation: [overview](/plugins/servers/mnemo/overview/), [setup](/plugi
 |---|---|
 | Package | PyPI `n24q02m-mnemo` (Python 3.11–3.14; 3.15 exempt pending `onnxruntime` wheel) |
 | Commands | `n24q02m-mnemo` (MCP server and operator subcommands; alias `mnemo-mcp`) and `mnemo` (in-process CLI over memory; alias `mnemo-pilot`) |
-| MCP transport | `stdio` via `n24q02m-mnemo mcp` (default); Streamable HTTP via `n24q02m-mnemo mcp --http` or `n24q02m-mnemo server start` on `/mcp` |
+| MCP transport | `stdio` via `n24q02m-mnemo mcp` (default); Streamable HTTP via `n24q02m-mnemo mcp --http` on `/mcp` |
 | State directory | `~/.n24q02m/mnemo/` (`profiles/<profile>/`, `subs/<sub>/` in multi-user mode) |
 | Claude Code plugin | `mnemo@n24q02m-plugins`, from `plugins/mnemo` in [n24q02m/claude-plugins](https://github.com/n24q02m/claude-plugins) |
 | Source | [n24q02m/mnemo](https://github.com/n24q02m/mnemo) |

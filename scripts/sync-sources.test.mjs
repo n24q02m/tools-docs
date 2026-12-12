@@ -320,10 +320,32 @@ test('portal docs do not link to nonexistent /plugins/get-started/ index route',
   walk(portalRoot);
 });
 
+test('compiles skret llms.txt into public/skret/llms.txt with portal URLs and removes stale copy if absent', () => {
+  const f = fixture();
+  const publicDir = join(f.base, 'site', 'public');
+  write(
+    f.skretDir,
+    'docs/public/llms.txt',
+    '# skret\r\n\r\n- [Getting Started](https://skret.n24q02m.com/guide/getting-started/)\r\n',
+  );
+  syncSources({ ...f, publicDir });
+  const outLlms = readFileSync(join(publicDir, 'skret', 'llms.txt'), 'utf8');
+  assert.equal(outLlms, '# skret\n\n- [Getting Started](https://docs.n24q02m.com/skret/guide/getting-started/)\n');
+
+  rmSync(join(f.skretDir, 'docs', 'public', 'llms.txt'));
+  syncSources({ ...f, publicDir });
+  assert.equal(existsSync(join(publicDir, 'skret', 'llms.txt')), false);
+  rmSync(f.base, { recursive: true, force: true });
+});
+
 test('portal serves /llms.txt directly instead of redirecting to skret', () => {
   const siteRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
   const llmsTxt = readFileSync(join(siteRoot, 'public', 'llms.txt'), 'utf8');
   assert.match(llmsTxt, /^# n24q02m tools\r?\n/);
+  assert.ok(
+    llmsTxt.includes('(https://docs.n24q02m.com/skret/llms.txt)'),
+    'public/llms.txt must link directly to https://docs.n24q02m.com/skret/llms.txt',
+  );
 
   const redirects = readFileSync(join(siteRoot, 'public', '_redirects'), 'utf8');
   const redirectLines = redirects

@@ -13,7 +13,7 @@ Full documentation: [overview](/plugins/servers/workspace/overview/), [setup](/p
 |---|---|
 | Package | npm `@n24q02m/workspace` (Node >= 22.12; LTS matrix 22 / 24 / 26) |
 | Commands | `workspace`, also installed as `better-workspace-mcp` |
-| MCP transport | stdio by default (local mode; the first run opens the Google consent flow on loopback); multi-user Streamable HTTP with `--http` or `MCP_TRANSPORT=http` |
+| MCP transport | stdio by default (`time`, `config`, and `help` work immediately; authorize an account with `workspace auth` or `config(action="account_add")`); multi-user Streamable HTTP with `--http` or `MCP_TRANSPORT=http` |
 | Accounts & state | Multi-account OAuth; config and state under `~/.n24q02m/workspace/` |
 | Claude Code plugin | `workspace@n24q02m-plugins`, from `plugins/workspace` in [n24q02m/claude-plugins](https://github.com/n24q02m/claude-plugins) |
 | Source | [n24q02m/workspace](https://github.com/n24q02m/workspace) |
