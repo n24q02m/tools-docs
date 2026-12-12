@@ -5,5 +5,6 @@ coverage/
 # Compiled from the skret and claude-plugins repositories by scripts/sync-sources.mjs.
 src/content/docs/skret/
 src/content/docs/plugins/
+public/skret/
 # Source checkouts the CI and deploy workflows clone for that compile.
 sources/

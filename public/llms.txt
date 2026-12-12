@@ -23,7 +23,7 @@
 
 ## CLI & Libraries
 
-- [skret](https://docs.n24q02m.com/skret/): Multi-cloud secret manager CLI and MCP server (AWS SSM, GCP Secret Manager, OCI Vault, Azure Key Vault); dedicated [skret llms.txt](https://skret.n24q02m.com/llms.txt).
+- [skret](https://docs.n24q02m.com/skret/): Multi-cloud secret manager CLI and MCP server (AWS SSM, GCP Secret Manager, OCI Vault, Azure Key Vault); dedicated [skret llms.txt](https://docs.n24q02m.com/skret/llms.txt).
 - [better-semantic-release](https://docs.n24q02m.com/bsr/overview/): Multi-channel semantic release automation (`better-semantic-release`).
 - [fastretrieval](https://docs.n24q02m.com/fastretrieval/overview/): Local embedding and reranking service and client (`fastretrieval`).
 - [hull](https://docs.n24q02m.com/hull/overview/): Shared MCP core helpers for Python (`n24q02m-hull`) and TypeScript (`@n24q02m/hull`).

@@ -60,7 +60,7 @@ Token hashes are scrypt (`hull token hash`). Wrong token → `401`; disabled use
 
 ```bash
 uv sync
-uv run hull config init          # write ~/.n24q02m/hull/config.toml (OpenRouter defaults)
+uv run hull config init          # write ~/.hull/config.toml (OpenRouter defaults)
 printf '%s' "$TOKEN" | uv run hull token hash  # mint a token_hash for users.toml / config
 uv run hull server start         # serves http://127.0.0.1:8000/mcp
 ```
