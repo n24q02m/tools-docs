@@ -342,7 +342,10 @@ test('portal serves /llms.txt directly instead of redirecting to skret', () => {
   const siteRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
   const llmsTxt = readFileSync(join(siteRoot, 'public', 'llms.txt'), 'utf8');
   assert.match(llmsTxt, /^# n24q02m tools\r?\n/);
-  assert.match(llmsTxt, /https:\/\/docs\.n24q02m\.com\/skret\/llms\.txt/);
+  assert.ok(
+    llmsTxt.includes('(https://docs.n24q02m.com/skret/llms.txt)'),
+    'public/llms.txt must link directly to https://docs.n24q02m.com/skret/llms.txt',
+  );
 
   const redirects = readFileSync(join(siteRoot, 'public', '_redirects'), 'utf8');
   const redirectLines = redirects
