@@ -8,7 +8,33 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'n24q02m tools',
-      description: 'Docs for skret, the MCP plugin stack, hull, and better-semantic-release (better-drive archived)',
+      description: 'Docs for skret, the MCP plugin stack, fastretrieval, hull, and better-semantic-release.',
+      head: [
+        {
+          tag: 'meta',
+          attrs: { property: 'og:image', content: 'https://docs.n24q02m.com/og-image.png' },
+        },
+        {
+          tag: 'meta',
+          attrs: { property: 'og:image:width', content: '1200' },
+        },
+        {
+          tag: 'meta',
+          attrs: { property: 'og:image:height', content: '630' },
+        },
+        {
+          tag: 'meta',
+          attrs: { property: 'og:image:alt', content: 'n24q02m developer tools documentation' },
+        },
+        {
+          tag: 'meta',
+          attrs: { name: 'twitter:card', content: 'summary_large_image' },
+        },
+        {
+          tag: 'meta',
+          attrs: { name: 'twitter:image', content: 'https://docs.n24q02m.com/og-image.png' },
+        },
+      ],
       social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/n24q02m' }],
       sidebar: [
         { label: 'Get started', slug: 'get-started/overview' },
