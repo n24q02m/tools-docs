@@ -34,3 +34,13 @@ pip install n24q02m-crg
 ```
 
 [Homebrew and Scoop](/install/package-managers/) explains how the tap and the bucket pin each release.
+
+## 30-second quickstart
+
+```sh
+# Build the local Tree-sitter + SQLite graph for your repo and inspect a file summary
+uvx --from n24q02m-crg crg build --repo .
+uvx --from n24q02m-crg crg query --pattern file_summary --target src/app.py
+```
+
+Measured on the `crg` Python source tree (37 files, 23,927 lines, 907,560 bytes): `crg` builds the local graph in `8.68 s` median and returns a `11,206`-byte structured `file_summary` for a `48,793`-byte module in `4.15 s` median (`81.0x` smaller context footprint vs scanning the full source tree).

@@ -34,3 +34,13 @@ pip install n24q02m-wet
 ```
 
 [Homebrew and Scoop](/install/package-managers/) explains how the tap and the bucket pin each release.
+
+## 30-second quickstart
+
+```sh
+# Index a local documentation directory offline and search with local ONNX reranking
+DOCS_IMPORT_ALLOWED_DIRS=./docs uvx --from n24q02m-wet wet docs import-source --type dir --library my-docs --version main ./docs
+uvx --from n24q02m-wet wet docs search my-docs --version main --limit 5 "authentication config"
+```
+
+Measured locally with zero paid API keys on 7 documentation Markdown files (`11,007` bytes): `wet docs import-source` indexes the corpus in `11.53 s` median (`DOCS_IMPORT_ALLOWED_DIRS`-scoped) and serves semantic/hybrid search results offline via local ONNX embeddings and reranking.
