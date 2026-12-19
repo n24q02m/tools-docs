@@ -81,6 +81,7 @@ export default defineConfig({
           { label: 'sillstone', badge: { text: 'Archived', variant: 'danger' }, slug: 'sillstone/overview' },
         ]},
         { label: 'Tool matrix', slug: 'reference/tool-matrix' },
+        { label: 'Sponsors & Support', slug: 'support' },
       ],
     }),
     sitemap(),
