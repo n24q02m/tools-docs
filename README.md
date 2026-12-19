@@ -35,6 +35,7 @@ then selects and verifies a versioned release.
 
 - [Install and run locally](#install-and-run-locally)
 - [Deploy](#deploy)
+- [Sponsors & Commercial Support](#sponsors--commercial-support)
 - [License](#license)
 
 ## Install and run locally
@@ -91,6 +92,12 @@ Requires repo secrets `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`. See `DEP
 
 </details>
 <!-- END: AUTO-GENERATED-CROSS-PROMO -->
+
+## Sponsors & Commercial Support
+
+This docs portal and all projects in the toolchain remain open source under the Apache-2.0 license. Back ongoing maintenance via [GitHub Sponsors](https://github.com/sponsors/n24q02m) ($5, $25, $100 monthly, or custom amount).
+
+Need custom MCP integration, self-hosted hardening, or scoped commercial support across `crg`, `email`, `notion`, `wet`, and `skret`? See [Sponsors & Support](https://docs.n24q02m.com/support/) or email [contact@n24q02m.com](mailto:contact@n24q02m.com).
 
 ## License
 
