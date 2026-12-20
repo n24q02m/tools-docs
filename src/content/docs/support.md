@@ -32,7 +32,7 @@ To discuss scope and pricing, email **[contact@n24q02m.com](mailto:contact@n24q0
 2. A short summary of your workflow, environment, and goal.
 3. Your preferred timeline.
 
-Engagements are quoted per scope and billed via invoice/merchant-of-record checkout after both sides agree on deliverables. No personal accounts or private credentials should be included in your initial inquiry.
+Engagements are scoped and quoted by email; billing terms are agreed in writing before work starts. No personal accounts or private credentials should be included in your initial inquiry.
 
 ## Community & Bug Reports
 
@@ -47,5 +47,8 @@ For public bugs, questions, and feature requests, please use the issue tracker o
 - [telegram](https://github.com/n24q02m/telegram/issues)
 - [workspace](https://github.com/n24q02m/workspace/issues)
 - [tools-docs](https://github.com/n24q02m/tools-docs/issues)
+- [hull](https://github.com/n24q02m/hull/issues)
+- [fastretrieval](https://github.com/n24q02m/fastretrieval/issues)
+- [better-semantic-release](https://github.com/n24q02m/better-semantic-release/issues)
 
 For security vulnerabilities, follow the private reporting instructions in each repository's `SECURITY.md`.
