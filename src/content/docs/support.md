@@ -20,19 +20,23 @@ Sponsor ongoing development at **[github.com/sponsors/n24q02m](https://github.co
 
 ## Commercial Support & Custom MCP Development
 
-For organizations that need hands-on help or custom engineering around `crg`, `email`, `notion`, `wet`, or `skret`, commercial engagements are available on a scoped basis:
+For teams that need hands-on setup or custom engineering around `skret`, `crg`, `wet`, `mnemo`, `notion`, `email`, `telegram`, `workspace`, `hull`, `fastretrieval`, or `better-semantic-release`, fixed-scope engagements are available:
 
-- **Custom MCP server / tool integration** — adapt or extend MCP servers and CLI tools for your internal APIs, auth flows, and deployment topology.
-- **Self-hosted hardening & migration** — configure multi-user HTTP mode, secret injection with `skret`, or migrate workflows safely.
-- **Priority maintenance & technical advisory** — scoped troubleshooting, code review, and feature prioritization.
+| Package | Price | What is included |
+| --- | --- | --- |
+| **Self-Hosted Hardening & skret Setup** | **$199** (one-time) | Configure multi-user HTTP mode, token auth, and `skret` secret injection for one service or deployment, with written setup and handoff notes. |
+| **Custom MCP Sprint** | **$399** (one-time) | Focused sprint to adapt an existing n24q02m MCP server or build one scoped integration against your internal API and auth flow. Deliverables and acceptance checks are agreed in writing before work starts. |
+| **Priority Advisory** | **$100/mo** (monthly) | Prioritized issue triage, troubleshooting guidance, and architecture or code-review feedback across the toolchain (best-effort response, no formal SLA). |
 
-To discuss scope and pricing, email **[contact@n24q02m.com](mailto:contact@n24q02m.com)** with:
+> There is no self-serve checkout for commercial services. All packages are scoped by email, and billing terms are agreed in writing before work starts. No binding SLA is offered unless explicitly signed in a separate agreement.
 
-1. The tool(s) you use (`crg`, `email`, `notion`, `wet`, `skret`, or custom MCP).
+To book a package or discuss a custom scope, email **[contact@n24q02m.com](mailto:contact@n24q02m.com)** with:
+
+1. The package or tool(s) you need (`skret`, `crg`, `wet`, `mnemo`, `notion`, `email`, `telegram`, `workspace`, `hull`, `fastretrieval`, `better-semantic-release`, or custom MCP).
 2. A short summary of your workflow, environment, and goal.
 3. Your preferred timeline.
 
-Engagements are scoped and quoted by email; billing terms are agreed in writing before work starts. No personal accounts or private credentials should be included in your initial inquiry.
+Do not include personal accounts or private credentials in your initial inquiry.
 
 ## Community & Bug Reports
 
