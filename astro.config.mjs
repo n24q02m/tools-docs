@@ -54,8 +54,14 @@ export default defineConfig({
           { label: 'Reference', collapsed: true, items: [{ autogenerate: { directory: 'plugins/reference' } }] },
         ]},
         { label: 'MCP servers', collapsed: true, items: [{ autogenerate: { directory: 'plugins/servers' } }] },
-        { label: 'fastretrieval', slug: 'fastretrieval/overview' },
-        { label: 'hull', slug: 'hull/overview' },
+        { label: 'fastretrieval', collapsed: false, items: [
+          { label: 'Overview', slug: 'fastretrieval/overview' },
+          { label: 'Quick start & HTTP server', slug: 'fastretrieval/quickstart' },
+        ]},
+        { label: 'hull', collapsed: false, items: [
+          { label: 'Overview', slug: 'hull/overview' },
+          { label: 'Quick start & CLI', slug: 'hull/quickstart' },
+        ]},
         { label: 'MCP & CLI Tools', collapsed: false, items: [
           { label: 'wet', slug: 'tools/wet' },
           { label: 'mnemo', slug: 'tools/mnemo' },
