@@ -1,42 +1,19 @@
 ---
 title: Sponsors & Support
-description: Support ongoing open-source maintenance via GitHub Sponsors or inquire about commercial support and custom MCP development.
+description: Support ongoing open-source maintenance via GitHub Sponsors or reach out about the n24q02m toolchain.
 ---
 
 All projects in the n24q02m toolchain remain open source under the **Apache-2.0** license. Funding sustains CI runners, dependency maintenance, security patching, and documentation across `skret`, `crg`, `wet`, `mnemo`, `notion`, `email`, `telegram`, `workspace`, `hull`, `fastretrieval`, and `better-semantic-release`.
 
 ## GitHub Sponsors
 
-Sponsor ongoing development at **[github.com/sponsors/n24q02m](https://github.com/sponsors/n24q02m)**:
-
-| Tier | Frequency | What it supports |
-| --- | --- | --- |
-| **$5** | Monthly | Ongoing CI maintenance, dependency updates, and security patches across the toolchain. Includes the GitHub Sponsor badge and an optional thank-you note. |
-| **$25** | Monthly | Active releases, bug fixes, and documentation improvements. Includes prioritized issue triage (best-effort, no formal SLA) and optional name or link listing on this page. |
-| **$100** | Monthly | Teams running `skret` or the MCP server stack in daily workflows. Includes prioritized bug triage, roadmap input via GitHub Discussions or email, and optional team name or logo listing on this page. |
-| **Custom** | Monthly or one-time | Choose any custom amount directly on GitHub Sponsors to back a specific tool or milestone. |
+Sponsor ongoing personal open-source maintenance at **[github.com/sponsors/n24q02m](https://github.com/sponsors/n24q02m)**. Monthly and one-time tiers are managed directly on GitHub Sponsors and support CI maintenance, dependency updates, bug fixes, security patches, and documentation across the toolchain.
 
 > Sponsorship does not alter the Apache-2.0 license terms or create a binding service-level agreement (SLA).
 
-## Commercial Support & Custom MCP Development
+## Contact
 
-For teams that need hands-on setup or custom engineering around `skret`, `crg`, `wet`, `mnemo`, `notion`, `email`, `telegram`, `workspace`, `hull`, `fastretrieval`, or `better-semantic-release`, fixed-scope engagements are available:
-
-| Package | Price | What is included |
-| --- | --- | --- |
-| **Self-Hosted Hardening & skret Setup** | **$199** (one-time) | Configure multi-user HTTP mode, token auth, and `skret` secret injection for one service or deployment, with written setup and handoff notes. |
-| **Custom MCP Sprint** | **$399** (one-time) | Focused sprint to adapt an existing n24q02m MCP server or build one scoped integration against your internal API and auth flow. Deliverables and acceptance checks are agreed in writing before work starts. |
-| **Priority Advisory** | **$100/mo** (monthly) | Prioritized issue triage, troubleshooting guidance, and architecture or code-review feedback across the toolchain (best-effort response, no formal SLA). |
-
-> There is no self-serve checkout for commercial services. All packages are scoped by email, and billing terms are agreed in writing before work starts. No binding SLA is offered unless explicitly signed in a separate agreement.
-
-To book a package or discuss a custom scope, email **[contact@n24q02m.com](mailto:contact@n24q02m.com)** with:
-
-1. The package or tool(s) you need (`skret`, `crg`, `wet`, `mnemo`, `notion`, `email`, `telegram`, `workspace`, `hull`, `fastretrieval`, `better-semantic-release`, or custom MCP).
-2. A short summary of your workflow, environment, and goal.
-3. Your preferred timeline.
-
-Do not include personal accounts or private credentials in your initial inquiry.
+For sponsorship questions, logo or listing updates, or general inquiries about the n24q02m open-source toolchain, email **[contact@n24q02m.com](mailto:contact@n24q02m.com)**. Do not include personal accounts or private credentials in your message.
 
 ## Community & Bug Reports
 
